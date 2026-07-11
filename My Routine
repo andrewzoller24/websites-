@@ -1,0 +1,40 @@
+<html>
+  <header>
+  <h1>Routine!</h1>
+  <nav>
+    <a href="#">About</a>
+    <a href="#">Routine</a>
+    <a href="#">Contact</a>
+  </nav>
+</header>
+
+<main>
+  <h2>My Routine!</h2>
+  <ol>
+    <li>Wake up and go to the bathroom</li>
+    <li>Eat breakfast <br>
+      <img src ="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRHiZjYITwJbsbtNWYwe2ZPM2iwdq3gDYcnUJDyHD9a4w&s=10">
+      <ul>
+        <li>Eggs</li>
+        <li>Bacon</li>
+        <li>Fruit</li>
+      </ul>
+    </li>
+    <li>Get dressed for work 
+      <a href= "https://www.rexel.com/en" target="_blank"> <img src="https://cdn.cookielaw.org/logos/d0b8386e-20cf-43f4-8c88-472f939eb4af/2c1e53c0-06f5-4fcc-bf39-db61c0fb4c06/8743beae-1719-4c22-8cec-bef59239eca7/Rexel_rgb.png" alt="eggs and bacon and toast"> </a>
+    </li>
+    <li>Start the car w/ remote start!</li>
+    <li>Gather work snacks/ protien and leave the house</li>
+    <li>Do all work tasks from 7:00am - 4:00pm </li>
+    <li>Make dinner for the family</li>
+    <li>Read The bible</li>
+    <li>Go to the gym</li>
+    <li>Come home and go to sleep </li>
+  </ol>
+
+</main>
+
+<footer>
+  <p>&copy andrewzoller2026 </p>
+</footer>
+</html>
